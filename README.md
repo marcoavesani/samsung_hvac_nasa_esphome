@@ -128,6 +128,12 @@ esphome::samsung_nasa_write::read_message(id(samsung_ac_bus), "20.00.00", 0x4269
 Sources: NASA protocol notes of the `samsung_ac` project and community
 message lists. Check every message on your wired controller before relying on it.
 
+## Home Assistant: heating curve card
+
+[`ha/`](ha/) has `heating-curve-card`, a Lovelace card to edit a weather
+compensation curve point by point by dragging the points, and the template
+sensors that turn such a curve into the Samsung water law offset (`0x4248`).
+
 ## Caveats
 
 - **Use at your own risk.** Writing a wrong message can change installer

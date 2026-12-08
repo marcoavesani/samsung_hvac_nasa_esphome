@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0 (2026-12-08)
+
+- `ha/heating-curve-card.js`: Home Assistant card to edit a heating curve
+  point by point (drag or arrow keys), with the unit's own curve, the band the
+  offset can reach and the current operating point.
+- `ha/README.md`: card configuration and the template sensors that turn a
+  multi-point curve into the water law offset.
+
 ## 0.2.1 (2026-11-20)
 
 - Read requests are sent once (`publish_data_once`): the unit answers with a
